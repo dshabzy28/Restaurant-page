@@ -13,6 +13,18 @@ module.exports = {
   devServer: {
     watchFiles: ["./src/index.html"],
   },
+   module: {
+    rules: [
+      {
+        test: /\.css$/i,
+        use: ['style-loader', 'css-loader'],
+      },
+      {
+      test: /\.(png|jpe?g|gif|svg)$/i, // <- handles PNG, JPG, GIF, SVG
+      type: 'asset/resource',          // <- tells Webpack to treat it as a file
+      },
+    ],
+  },
   plugins: [
     new HtmlWebpackPlugin({
       template: './src/index.html',
