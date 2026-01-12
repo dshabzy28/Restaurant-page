@@ -1,0 +1,13 @@
+.men {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+.card {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
