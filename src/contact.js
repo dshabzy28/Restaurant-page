@@ -5,7 +5,6 @@ const data ={
     text:"CONTACT US"
 };
 
-
 export function contact () {
     let html;
 
